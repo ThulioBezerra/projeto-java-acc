@@ -2,7 +2,7 @@ package classes;
 
 public class menuTab {
     public int opcao;
-
+    public int[][] tab = new int[8][8];
     public void initialMenu(){
     do{
         System.out.println(
@@ -22,4 +22,18 @@ public class menuTab {
     public void iniciarJogo(){
         
     }
+    public void montarTabuleiro(){
+        for(int i = 0; i < 8; i++){
+            for(int j = 0; j < 8; j++){
+                if(i % 2 == 0){
+                    if(j % 2 == 0){
+                        tab[i][j] = 1;
+                    }else{
+                        tab[i][j] = 0; 
+                    }
+            }
+        }
+    }
+
+}
 }
